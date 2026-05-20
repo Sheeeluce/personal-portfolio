@@ -1,12 +1,14 @@
 import ProjectCard from "./ProjectCard"
 
-export default function ProjectList() {
+export default function ProjectList({projects}) {
     return(
-        projects.map((project)=> 
-        <ProjectCard
-            key={project.id}
-            project={project}
-        />
-        )
+        <div className="project-list">
+        {projects.map((project)=> (
+            <ProjectCard
+                key={project.id}
+                project={project}
+            />
+        ))}
+        </div>
     )
 }
